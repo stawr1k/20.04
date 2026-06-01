@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: none;
+}
+body{
+    font-family: 'Jaro', sans-serif;
+    font-optical-sizing: none;
+    font-weight: 200;
+}
+button{
+    border-style: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Jaro', sans-serif;
+}
+li,a{
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    width: 100%;
+}
+nav{
+    margin: 0 auto;
+    max-width: 1280px;
+    height: 65px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    ul{
+        max-width: 286px;
+        display: flex;
+        justify-content: space-around;
+        gap: 15px;
+        a:hover{
+            font-size: 1.8125rem;
+        }
+    }
+    a{
+        color: black;
+        font-size: 1.625rem;
+        transition: all 0.2s ease;
+    }
+    .nav_zagolovok{
+        font-size: 3.375rem;
+    }
+}
+
+section{
+    width: 100%;
+    height: 638px;
+}
+.sec{
+    margin: 0 auto;
+    max-width: 1280px;
+    height: 638px;
+    background-image: url(images/main.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .sec_inside{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        width: 80%;
+        height: 398px;
+        background-color: white;
+    }
+    #sec_bars{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        width: 80%;
+        height: 259px;
+        .sec_lists{
+            padding: 10px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px black solid;
+            div{
+                width: 50%;
+                height: auto;
+            }
+        }
+    }
+}
+
+footer{
+    overflow-y: hidden;
+    margin: 0 auto;
+    width: 100%;
+    height: 473px;
+    .footer_inside{
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+}
+.footer_top{
+    height: 199px;
+    display: flex;
+    align-items: center;
+    .footer_top_left{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        a{
+            font-size: 1.625rem;
+            font-weight: 200;
+            color: black;
+            min-width: none;
+            max-width: none;
+            transition: all 0.2s ease;
+        }
+        a:hover{
+            font-size: 1.75rem;
+        }
+    }
+    .footer_top_right{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        p{
+            font-size: 1.625rem;
+            font-weight: 200;
+            color: black;
+        }
+    }
+}
+.footer_bot{
+    a{
+        font-size: 11rem;
+        color: black;
+        transition: all 0.2s ease;
+    }
+    p{
+        font-size: 1.125rem;
+        font-weight: 100;
+    }
+}
+.footer_border{
+    height: 32px;
+    width: 100%;
+    background-size: contain;
+}
+// adapt
+@media (max-width: 1279px){
+    .sec{
+        background-image: url(images/main1.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    nav{
+        width: 90%;
+        margin: 0 auto;
+    }
+    footer{
+        height: 500px;
+    }
+    .footer_top{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        width: 100%;
+    }
+    .footer_bot{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        width: 100%;
+    }
+    .footer_border{
+        background-image: url(images/black_border.png);
+    }
+}
+
+@media (max-width: 767px){
+    .sec{
+        background-image: url(images/main2.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        .sec_inside{
+            height: 320px;
+        }
+    }
+    html{
+        font-size: 0.5rem;
+    }
+    footer{
+        .footer_top{
+            height: 100px;
+            width: 80%;
+            margin: 0 auto;
+        }
+        .footer_bot{
+            margin: 0 auto;
+            width: 80%;
+        }
+        width: 100%;
+        height: 250px;
+    }
+    nav {
+        height: 126px;
+        display: flex;
+        justify-content: space-around;
+        ul {
+            height: 60%;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: column;
+            width: auto;
+        }
+        .nav_zagolovok{
+            font-size: 6rem;
+        }
+    }
+    .footer_border{
+        background-image: url(images/black_border.png);
+    }
+}

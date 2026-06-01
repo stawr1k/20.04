@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: none;
+}
+body{
+    font-family: 'Jaro', sans-serif;
+    font-optical-sizing: none;
+    font-weight: 200;
+}
+button{
+    border-style: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Jaro', sans-serif;
+}
+li,a{
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    width: 100%;
+}
+nav{
+    margin: 0 auto;
+    max-width: 1280px;
+    height: 65px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    ul{
+        max-width: 286px;
+        display: flex;
+        justify-content: space-around;
+        gap: 15px;
+        a:hover{
+            font-size: 1.8125rem;
+        }
+    }
+    a{
+        color: black;
+        font-size: 1.625rem;
+        transition: all 0.2s ease;
+    }
+    .nav_zagolovok{
+        font-size: 3.375rem;
+    }
+}
+
+.sec1{
+    min-height: 406px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    div{
+        display: flex;
+        height: 256px;
+        justify-content: space-between;
+        flex-direction: column;
+        max-width: 1220px;
+        margin: 0 auto;
+        text-align: center;
+        color: white;
+        h1{
+            font-size: 3.75rem;
+            font-weight: 100;
+        }
+    }
+}
+
+.sec2{
+    min-height: 1600px;
+    max-width: 1280px;
+    margin: 0 auto;
+    .sec2_main{
+        max-width: 1280px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+.sec2_recognition, .sec2_mike_vera, .sec2_background, .sec2_contact{
+    width: 630px;
+    height: 800px;
+}
+.sec2_background{
+    background-image: url(images/pech.png)
+}
+.sec2_recognition{
+    background-color: #CD9D64;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .sec2_recognition_inside{
+        width: 91%;
+        height: 95%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        p{
+            font-weight: 200;
+        }
+        #sec2_arts{
+            div{
+                border-bottom: 1px black solid;
+                min-height: 65px;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                h3{
+                    font-size: 1.875rem;
+                    font-weight: 200;
+                }
+            }
+        }
+    }
+}
+.sec2_mike_vera{
+    height: 800px;
+    background-image: url(images/Image.png);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    .sec2_mike_vera_sign{
+        background-color: rgba($color: #000000, $alpha: 0.8);
+        border-radius: 16px;
+        width: 95%;
+        height: 30%;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        .sec2_mike_vera_sign_ins{
+            width: 95%;
+            height: 85%;
+            h2{
+                text-align: center;
+                font-size: 6rem;
+            }
+        }
+        .sec2_mike_vera_stat{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9999px;
+            font-size: 1.75rem;
+            width: 177px;
+            height: 44px;
+            border: 1px white solid;
+        }
+    }
+}
+.sec2_contact{
+    p, h1, h2{
+        color: white;
+    }
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .sec2_contact_inside{
+        width: 90%;
+        height: 94%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        h1{
+            font-size: 9.375rem;
+            border-top: 1px white solid;
+        }
+        .sec2_contact_top{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            .sec2_contact_top_par{
+                gap: 24px;
+                display: flex;
+                flex-direction: column;
+                div{
+                    display: flex;
+                    justify-content: space-between;
+                }
+                h2{
+                    font-size: 1.875rem;
+                    font-weight: 100;
+                }
+            }
+        }
+    }
+}
+
+footer{
+    overflow-y: hidden;
+    margin: 0 auto;
+    width: 100%;
+    height: 473px;
+    .footer_inside{
+        max-width: 1280px;
+        margin: 0 auto;
+    }
+}
+.footer_top{
+    height: 199px;
+    display: flex;
+    align-items: center;
+    .footer_top_left{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        a{
+            font-size: 1.625rem;
+            font-weight: 200;
+            color: black;
+            min-width: none;
+            max-width: none;
+            transition: all 0.2s ease;
+        }
+        a:hover{
+            font-size: 1.75rem;
+        }
+    }
+    .footer_top_right{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        p{
+            font-size: 1.625rem;
+            font-weight: 200;
+            color: black;
+        }
+    }
+}
+.footer_bot{
+    a{
+        font-size: 11rem;
+        color: black;
+        transition: all 0.2s ease;
+    }
+    p{
+        font-size: 1.125rem;
+        font-weight: 100;
+    }
+}
+.footer_border{
+    height: 32px;
+    width: 100%;
+}
+
+//   Adapt
+
+@media (max-width: 1279px) {
+    html{
+        font-size: 0.8rem;
+    }
+    nav{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .sec2_recognition, .sec2_mike_vera, .sec2_background, .sec2_contact{
+        width: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .sec2_mike_vera{
+        background-image: url(images/Image1.png);
+        height: 600px;
+        background-position: center;
+        .sec2_mike_vera_sign{
+            height: 200px;
+            width: 85%;
+        }
+    }
+    .sec1{
+        div{
+            height: 70%;
+            width: 90%;
+        }
+    }
+    footer{
+        height: 470px;
+    }
+    .sec2_background{
+        height: 650px;
+        background-position: center;
+    }
+    .sec2_contact{
+        height: 600px;
+    }
+    .footer_top{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        width: 100%;
+    }
+    .footer_bot{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        width: 100%;
+    }
+    .footer_border{
+        background-image: url(images/black_border.png);
+    }
+}
+
+
+@media (max-width: 767px) {
+    html{
+        font-size: 0.5rem;
+    }
+    footer{
+        .footer_top{
+            height: 100px;
+            width: 80%;
+            margin: 0 auto;
+        }
+        .footer_bot{
+            margin: 0 auto;
+            width: 80%;
+        }
+        width: 100%;
+        height: 250px;
+    }
+    .sec1{
+        height: auto;
+        div{
+            width: 90%;
+            height: auto;
+        }
+        h1{
+            font-size: 2rem;
+        }
+    }
+    .sec2_contact_inside h1{
+        font-size: 1.5rem;
+    }
+    .sec2_recognition{
+        height: 570px;
+    }
+    .sec2_mike_vera{
+        height: 500px;
+        .sec2_mike_vera_stat{
+            margin: 0 auto;
+            p{
+                font-size: 2rem;
+            }
+        }
+        .sec2_mike_vera_sign{
+            height: 200px;
+            width: 75%;
+            h2{
+                margin: 0 auto;
+                width: 50%;
+            }
+        }
+        h2{
+            font-size: 1rem;
+        }
+    }
+    .sec2_background{
+       height: 500px;
+    }
+    .sec2_contact{
+        height: 400px;
+    }
+    .sec2_contact_top_par{
+        font-size: 2rem;
+    }
+    nav{
+        height: 126px;
+        display: flex;
+        justify-content: space-around;
+        ul{
+            height: 60%;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: column;
+            width: auto;
+        }
+        .nav_zagolovok{
+            font-size: 6rem;
+        }
+    }
+    .footer_border{
+        background-image: url(images/black_border.png);
+    }
+}
